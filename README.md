@@ -89,7 +89,7 @@
 | `openworld_train.csv` | 공통 split — train (23,200행) |
 | `openworld_test.csv` | 공통 split — test (5,800행) |
 
-- Feature는 **190개**입니다. 조교 공지의 leakage 패턴 때문에 각 trace의 **앞 14개 packet은 제외**했습니다.
+- Feature는 **190개**입니다. 조교님 공지의 leakage 패턴 때문에 각 trace의 **앞 14개 packet은 제외**했습니다.
 - train/test는 `sample_id` 기준으로 나뉘어 있고, 팀원 전체(KNN, Tree Ensemble, SVM)가 같은 split을 씁니다.
 - 라벨: monitored는 `0~94`(95개 사이트), unmonitored는 `-1`.
 
