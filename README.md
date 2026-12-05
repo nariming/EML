@@ -39,7 +39,7 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 |---|---|---|
 | Kanghee Lim (임강희) | Data analysis and preprocessing | TODO |
 | Gaeui Yu (유가의) | Feature extraction | TODO |
-| Narim Park (박나림) | SVM | [`SVM/`](./SVM) |
+| Narim Park (박나림), Team Lead | SVM | [`SVM/`](./SVM) |
 | Minju Yoon (윤민주) | Tree Ensemble | TODO |
 | Seoyeon Choi (최서연) | k-NN | TODO |
 | Sejin Hwang (황세진) | Performance evaluation and comparison | TODO |
