@@ -1,0 +1,78 @@
+{
+  "model": "SVM",
+  "features": 190,
+  "scaler": "StandardScaler",
+  "split": "team common split (openworld_train.csv / openworld_test.csv)",
+  "n_train": 23200,
+  "n_test": 5800,
+  "closed_world": {
+    "best_params": {
+      "C": 100,
+      "gamma": "scale",
+      "kernel": "rbf"
+    },
+    "grid_cv_acc": 0.8269996351731352,
+    "cv5_acc_mean": 0.8917105263157895,
+    "cv5_acc_std": 0.007028705487571984,
+    "test_acc": 0.9,
+    "test_top5_acc": 0.9615789473684211,
+    "test_macro_f1": 0.9000426482645746,
+    "test_macro_precision": 0.9027009290445712,
+    "test_macro_recall": 0.8999999999999998
+  },
+  "open_world_multiclass": {
+    "best_params": {
+      "C": 100,
+      "gamma": "scale",
+      "kernel": "rbf"
+    },
+    "grid_cv_acc": 0.7412493824618509,
+    "cv5_acc_mean": 0.8501293103448276,
+    "cv5_acc_std": 0.005016693298657429,
+    "test_acc_96class": 0.8629310344827587,
+    "test_macro_f1": 0.8561053391557847,
+    "monitored_only_site_acc": 0.8255263157894737,
+    "unmonitored_recall": 0.934,
+    "mon_vs_unmon_from_multiclass": {
+      "TPR": 0.8907894736842106,
+      "FPR": 0.066,
+      "Precision": 0.9624680125106625,
+      "F1": 0.9252425857591909,
+      "ROC_AUC": 0.9524938157894738,
+      "AP": 0.9713692555132465,
+      "TPR_at_FPR_1pct": 0.41973684210526313,
+      "TPR_at_FPR_5pct": 0.7402631578947368,
+      "TP": 3385,
+      "FN": 415,
+      "FP": 132,
+      "TN": 1868
+    },
+    "precision_by_base_rate": {
+      "unmon:mon = 1:1": 0.9310193079927388,
+      "unmon:mon = 10:1": 0.5744103173256406,
+      "unmon:mon = 100:1": 0.11891796943614966,
+      "unmon:mon = 1000:1": 0.013317072211184769
+    }
+  },
+  "open_world_binary": {
+    "TPR": 0.9405263157894737,
+    "FPR": 0.1695,
+    "Precision": 0.9133657040633785,
+    "F1": 0.9267470504343316,
+    "ROC_AUC": 0.9553344736842105,
+    "AP": 0.9716411844190419,
+    "TPR_at_FPR_1pct": 0.405,
+    "TPR_at_FPR_5pct": 0.7528947368421053,
+    "TP": 3574,
+    "FN": 226,
+    "FP": 339,
+    "TN": 1661,
+    "test_acc": 0.9025862068965518,
+    "precision_by_base_rate": {
+      "unmon:mon = 1:1": 0.8473009174746924,
+      "unmon:mon = 10:1": 0.3568647029455816,
+      "unmon:mon = 100:1": 0.05257119322193456,
+      "unmon:mon = 1000:1": 0.005518208234389523
+    }
+  }
+}

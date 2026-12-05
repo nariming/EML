@@ -1,0 +1,4 @@
+실험,Accuracy,Macro-F1,TPR,FPR,Precision,ROC-AUC,AP
+Closed-world (95),0.9,0.9,,,,,
+Open-world multi-class (96),0.8629,0.8561,0.8908,0.066,0.9625,0.9525,0.9714
+Open-world binary,0.9026,,0.9405,0.1695,0.9134,0.9553,0.9716
