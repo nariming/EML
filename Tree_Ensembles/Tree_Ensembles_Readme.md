@@ -1,4 +1,4 @@
-# Website Fingerprinting Classification with Random Forest
+# Random Forest - Website Fingerprinting Classification
 
 ## Input & Output
 
@@ -30,20 +30,17 @@
 
 ## Tunable Parameters
 
-| Category | Parameter | Default | Description |
-| --- | --- | --- | --- |
-| **Paths & Labels** | `CSV_MON`, `CSV_UNMON`, `CSV_TRAIN`, `CSV_TEST` | `/content/*.csv` | Input CSV file paths |
-|  | `UNMON_LABEL` | `-1` | Class label for unmonitored traffic |
-| **Initial Model** | `n_estimators` | `20` | Number of trees for initial feature importance extraction |
-|  | `criterion` | `"entropy"` | Split quality criterion (`"gini"` or `"entropy"`) |
-| **Feature Selection** | `feature_imp.head(20)` | `20` | Number of top features selected out of 190 |
-| **GridSearchCV** | `param_grid['n_estimators']` | `[20, 50, 100, 200]` | Candidate tree counts for tuning |
-|  | `param_grid['criterion']` | `['gini', 'entropy']` | Candidate split criteria for tuning |
-|  | `cv` | `None` (5-Fold) | Number of cross-validation folds |
+| Parameter | Default | Description |
+| --- | --- | --- |
+| `CSV_MON`, `CSV_UNMON`, `CSV_TRAIN`, `CSV_TEST` | `/content/*.csv` | Input CSV file paths |
+| `UNMON_LABEL` | `-1` | Class label for unmonitored traffic |
+| `n_estimators` | `20` | Number of trees for initial feature importance extraction |
+| `criterion` | `"entropy"` | Split quality criterion (`"gini"` or `"entropy"`) |
+| `feature_imp.head(20)` | `20` | Number of top features selected out of 190 |
 
 ---
 
-## Saved Model Files (`Tree_Ensembles_Model.zip`)
+## Saved Model Files (Tree_Ensembles_Models.zip)
 
 * **`RandomForestClassifier_ClosedWorld.joblib`**: Multi-class classifier (95 classes) identifying specific monitored websites.
 * **`RandomForestClassifier_OpenWorld_Bin.joblib`**: Binary classifier (2 classes: `1` vs. `-1`) distinguishing monitored vs. unmonitored traffic.
