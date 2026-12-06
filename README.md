@@ -2,6 +2,8 @@
 
 This repository contains the code and results of team **EML** for our machine learning course project. We compare machine learning models for website fingerprinting (WF) using features of encrypted Tor traffic, in both closed-world and open-world settings.
 
+The `main` branch holds this overview only. The code of each part is in its own branch, linked below.
+
 ## Background
 
 Website fingerprinting is a traffic-analysis attack that infers which website a user visits from encrypted traffic patterns, without access to the page contents. Even when users rely on an anonymity system such as Tor, a passive local eavesdropper (e.g., a network administrator, an ISP, or a malicious Tor guard relay) can observe metadata such as packet directions and timing between the user and the entry relay. The adversary only observes traffic; it never inserts, modifies, or drops packets. Because different websites produce distinguishable traffic patterns, a machine learning classifier can exploit them to infer browsing activity.
@@ -37,25 +39,40 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 
 **Team Lead:** Narim Park (박나림)
 
-| Member | Role | Directory |
+| Member | Role | Code |
 |---|---|---|
-| Kanghee Lim (임강희) | Data analysis and preprocessing | [`DataAnalysis&Preprocessing/`](https://github.com/nariming/EML/tree/DataAnalysis&Preprocessing) |
-| Gaeui Yu (유가의) | Feature extraction | TODO |
-| Narim Park (박나림) | SVM | [`SVM/`](https://github.com/nariming/EML/tree/SVM) |
-| Minju Yoon (윤민주) | Tree Ensemble | TODO |
-| Seoyeon Choi (최서연) | k-NN | [`KNN/`](https://github.com/nariming/EML/tree/KNN) |
-| Sejin Hwang (황세진) | Performance comparison | [`Testing/`](https://github.com/nariming/EML/tree/Testing)|
+| Kanghee Lim (임강희) | Data analysis and preprocessing | [`DataAnalysis&Preprocessing`](https://github.com/nariming/EML/tree/DataAnalysis%26Preprocessing) |
+| Gaeui Yu (유가의) | Feature extraction | [`FeatureExtraction`](https://github.com/nariming/EML/tree/FeatureExtraction/Feature_Extraction) |
+| Narim Park (박나림) | SVM | [`SVM`](https://github.com/nariming/EML/tree/SVM) |
+| Minju Yoon (윤민주) | Tree Ensemble | [`TreeEnsembles`](https://github.com/nariming/EML/tree/TreeEnsembles/Tree_Ensembles) |
+| Seoyeon Choi (최서연) | k-NN | [`KNN`](https://github.com/nariming/EML/tree/KNN) |
+| Sejin Hwang (황세진) | Performance comparison | [`Testing`](https://github.com/nariming/EML/tree/Testing) |
 
 All members contributed to the result analysis and the final presentation.
 
 ## How to Run
 
-Instructions for running each model are in the README of its directory.
+Instructions for running each part are in the README of its branch.
 
-- SVM: [`SVM/README.md`](https://github.com/nariming/EML/blob/SVM/README.md)
-- Tree Ensemble: TODO
-- k-NN: [`KNN/README.md`](https://github.com/nariming/EML/blob/KNN/README.md)
-- Performance comparison: [`Testing/README.md`](https://github.com/nariming/EML/blob/Testing/README.md)
+| Part | README |
+|---|---|
+| Data analysis and preprocessing | [README](https://github.com/nariming/EML/blob/DataAnalysis%26Preprocessing/README.md) |
+| Feature extraction | [README](https://github.com/nariming/EML/blob/FeatureExtraction/Feature_Extraction/README.md) |
+| SVM | [README](https://github.com/nariming/EML/blob/SVM/README.md) |
+| Tree Ensemble | [README](https://github.com/nariming/EML/blob/TreeEnsembles/Tree_Ensembles/README.md) |
+| k-NN | [README](https://github.com/nariming/EML/blob/KNN/README.md) |
+| Performance comparison | [README](https://github.com/nariming/EML/blob/Testing/README.md) |
+
+## Extra Credit — Single-fragment Website Fingerprinting
+
+For the Extra Credit, we classify a **single fragment** of a visit instead of a full trace: each sample is one `.cell` fragment file, labeled as one of 25 monitored websites (`0`–`24`) or unmonitored (`-1`). This uses separate Extra Credit data, not the feature CSV files of the main project.
+
+All Extra Credit work is in the [`ExtraCredit`](https://github.com/nariming/EML/tree/ExtraCredit) branch.
+
+| Part | Member | Code and README |
+|---|---|---|
+| Data preparation | Minju Yoon (윤민주) | TODO |
+| Two-stage LightGBM classifier | Seoyeon Choi (최서연) | [`LightGBM/`](https://github.com/nariming/EML/tree/ExtraCredit/LightGBM) · [README](https://github.com/nariming/EML/blob/ExtraCredit/LightGBM/README.md) |
 
 ## References
 
