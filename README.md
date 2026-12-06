@@ -14,7 +14,7 @@
  This is a basic 80/20 train/test split created during preprocessing. For subsequent K-fold validation or hyperparameter tuning, fit the scaler on each training fold only, then use it to transform the corresponding validation fold. This prevents data leakage. The split, label, and data leakage notes above are important for reproducing and interpreting the experimental procedure.
 
 
-### Reviewing and Interpreting Files in `tor_output`**
+### **Reviewing and Interpreting Files in `tor_output`**
 
 <img width="2240" height="640" alt="monitored_traces_per_class" src="https://github.com/user-attachments/assets/bd3a35da-d6ea-4a93-b37d-2bf3ce95ce7a" />
 
