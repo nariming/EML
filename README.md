@@ -42,9 +42,9 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 | Member | Role | Code |
 |---|---|---|
 | Kanghee Lim (임강희) | Data analysis and preprocessing | [`DataAnalysis&Preprocessing`](https://github.com/nariming/EML/tree/DataAnalysis%26Preprocessing) |
-| Gaeui Yu (유가의) | Feature extraction | [`FeatureExtraction`](https://github.com/nariming/EML/tree/FeatureExtraction/Feature_Extraction) |
+| Gaeui Yu (유가의) | Feature extraction | [`FeatureExtraction`](https://github.com/nariming/EML/tree/FeatureExtraction) |
 | Narim Park (박나림) | SVM | [`SVM`](https://github.com/nariming/EML/tree/SVM) |
-| Minju Yoon (윤민주) | Tree Ensemble | [`TreeEnsembles`](https://github.com/nariming/EML/tree/TreeEnsembles/Tree_Ensembles) |
+| Minju Yoon (윤민주) | Tree Ensemble | [`TreeEnsembles`](https://github.com/nariming/EML/tree/TreeEnsembles) |
 | Seoyeon Choi (최서연) | k-NN | [`KNN`](https://github.com/nariming/EML/tree/KNN) |
 | Sejin Hwang (황세진) | Performance comparison | [`Testing`](https://github.com/nariming/EML/tree/Testing) |
 
@@ -57,9 +57,9 @@ Instructions for running each part are in the README of its branch.
 | Part | README |
 |---|---|
 | Data analysis and preprocessing | [README](https://github.com/nariming/EML/blob/DataAnalysis%26Preprocessing/README.md) |
-| Feature extraction | [README](https://github.com/nariming/EML/blob/FeatureExtraction/Feature_Extraction/README.md) |
+| Feature extraction | [README](https://github.com/nariming/EML/blob/FeatureExtraction/README.md) |
 | SVM | [README](https://github.com/nariming/EML/blob/SVM/README.md) |
-| Tree Ensemble | [README](https://github.com/nariming/EML/blob/TreeEnsembles/Tree_Ensembles/README.md) |
+| Tree Ensemble | [README](https://github.com/nariming/EML/blob/TreeEnsembles/README.md) |
 | k-NN | [README](https://github.com/nariming/EML/blob/KNN/README.md) |
 | Performance comparison | [README](https://github.com/nariming/EML/blob/Testing/README.md) |
 
