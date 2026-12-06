@@ -41,10 +41,10 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 |---|---|---|
 | Kanghee Lim (임강희) | Data analysis and preprocessing | TODO |
 | Gaeui Yu (유가의) | Feature extraction | TODO |
-| Narim Park (박나림) | SVM | [`SVM/`](https://github.com/nariming/EML/tree/Testing/SVM) |
+| Narim Park (박나림) | SVM | [[`SVM/`](https://github.com/nariming/EML/tree/Testing/SVM)](https://github.com/nariming/EML/tree/SVM) |
 | Minju Yoon (윤민주) | Tree Ensemble | TODO |
 | Seoyeon Choi (최서연) | k-NN | TODO |
-| Sejin Hwang (황세진) | Performance evaluation and comparison | [./Testing](https://github.com/nariming/EML/tree/Testing) |
+| Sejin Hwang (황세진) | Performance evaluation and comparison |https://github.com/nariming/EML/blob/Testing/README.md|
 
 All members contributed to the result analysis and the final presentation.
 
@@ -52,10 +52,10 @@ All members contributed to the result analysis and the final presentation.
 
 Instructions for running each model are in the README of its directory.
 
-- SVM: [`SVM/`](https://github.com/nariming/EML/tree/Testing/SVM)
+- SVM: [[`SVM/`](https://github.com/nariming/EML/tree/Testing/SVM)](https://github.com/nariming/EML/tree/SVM)
 - k-NN: TODO
 - Tree Ensemble: TODO
-- Performance comparison: [`SVM/README.md`](https://github.com/nariming/EML/blob/Testing/SVM/README.md)
+- Performance comparison: https://github.com/nariming/EML/blob/Testing/README.md
 
 ## References
 
