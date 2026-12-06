@@ -43,7 +43,7 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 | Gaeui Yu (유가의) | Feature extraction | TODO |
 | Narim Park (박나림) | SVM | [`SVM/`](https://github.com/nariming/EML/tree/SVM) |
 | Minju Yoon (윤민주) | Tree Ensemble | TODO |
-| Seoyeon Choi (최서연) | k-NN | TODO |
+| Seoyeon Choi (최서연) | k-NN | [`KNN/`](https://github.com/nariming/EML/tree/KNN) |
 | Sejin Hwang (황세진) | Performance comparison | [`Testing/`](https://github.com/nariming/EML/tree/Testing)|
 
 All members contributed to the result analysis and the final presentation.
@@ -54,7 +54,7 @@ Instructions for running each model are in the README of its directory.
 
 - SVM: [`SVM/README.md`](https://github.com/nariming/EML/blob/SVM/README.md)
 - Tree Ensemble: TODO
-- k-NN: TODO
+- k-NN: [`KNN/README.md`](https://github.com/nariming/EML/blob/KNN/README.md)
 - Performance comparison: [`Testing/README.md`](https://github.com/nariming/EML/blob/Testing/README.md)
 
 ## References
