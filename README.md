@@ -71,7 +71,7 @@ All Extra Credit work is in the [`ExtraCredit`](https://github.com/nariming/EML/
 
 | Part | Member | Code and README |
 |---|---|---|
-| Data preparation | Minju Yoon (윤민주) | TODO |
+| Data preparation | Minju Yoon (윤민주) | [`Data_Preparation/`](https://github.com/nariming/EML/blob/ExtraCredit/Data_Preparation) · [README](https://github.com/nariming/EML/blob/ExtraCredit/Data_Preparation/README.md) |
 | Two-stage LightGBM classifier | Seoyeon Choi (최서연) | [`LightGBM/`](https://github.com/nariming/EML/tree/ExtraCredit/LightGBM) · [README](https://github.com/nariming/EML/blob/ExtraCredit/LightGBM/README.md) |
 
 ## References
