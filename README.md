@@ -42,7 +42,7 @@ Candidate feature groups were packet direction, packet timing, cumulative traffi
 | Member | Role | Code |
 |---|---|---|
 | Kanghee Lim (임강희) | Data analysis and preprocessing | [`DataAnalysis&Preprocessing`](https://github.com/nariming/EML/tree/DataAnalysis%26Preprocessing) |
-| Gaeui Yu (유가의) | Feature extraction | [`FeatureExtraction`](https://github.com/nariming/EML/tree/FeatureExtraction) |
+| Jiayi Liu (유가의) | Feature extraction | [`FeatureExtraction`](https://github.com/nariming/EML/tree/FeatureExtraction) |
 | Narim Park (박나림) | SVM | [`SVM`](https://github.com/nariming/EML/tree/SVM) |
 | Minju Yoon (윤민주) | Tree Ensemble | [`TreeEnsembles`](https://github.com/nariming/EML/tree/TreeEnsembles) |
 | Seoyeon Choi (최서연) | k-NN | [`KNN`](https://github.com/nariming/EML/tree/KNN) |
