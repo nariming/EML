@@ -43,9 +43,7 @@ All `.cell` files inside `MON_PATH` (`mon_25`) and `UNMON_PATH` (`unmon_5000`) a
 
 | Item | Specification | Description |
 | --- | --- | --- |
-| Directory Paths | `MON_PATH` (`mon_25`)<br>
-
-<br>`UNMON_PATH` (`unmon_5000`) | Folders containing split and merged traffic traces (`.cell`) |
+| Directory Paths | `MON_PATH` (`mon_25`)`UNMON_PATH` (`unmon_5000`) | Folders containing split and merged traffic traces (`.cell`) |
 | Filename Format (Split) | `{site_id}-{sample_id}_split_{split_id}.cell` | Individual sub-traces split across paths (e.g., `0-0_split_0.cell`) |
 | Filename Format (Join) | `{site_id}-{sample_id}_join.cell` | Merged traffic trace combining splits (e.g., `0-0_join.cell`) |
 | Internal Format | Tab-separated (`\t`), no header | Two columns per packet: `timestamp` and `direction` (`+1` outgoing, `-1` incoming) |
