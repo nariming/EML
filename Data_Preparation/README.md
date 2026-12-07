@@ -1,4 +1,3 @@
-```markdown
 # Extra Credit — Data Preparation
 
 This script extracts 190 statistical and packet-level features from network traffic traces (`.cell`) protected by the Traffic Sliver BWF defense, generating datasets ready for Website Fingerprinting (WFP) classification models.
