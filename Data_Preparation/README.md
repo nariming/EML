@@ -78,12 +78,5 @@ Extracted feature vectors are saved as CSV files with floating-point values form
 ## 5. Edge-Case Handling
 
 * Initial Packet Skipping (`SKIP = 14`): To exclude connection establishment and handshake noise, the first 14 packets of each trace are discarded, and timestamps are reset to `0` starting from the 15th packet.
-* Zero-Padding for Empty or Short Traces: Unlike unsplit datasets (`mon_standard`, `unmon_standard10`), Traffic Sliver splitting (`mon_25`, `unmon_5000`) can produce sub-traces with 0 bytes (0 packets) or 14 or fewer packets (`len <= SKIP`) on underutilized paths. To prevent indexing and array-length errors inside `feats()`, traces with `len <= 14` bypass feature calculation and are **zero-padded across all 190 feature columns (`0.0000`)**.
+* Zero-Padding for Empty or Short Traces: Traffic Sliver splitting (`mon_25`, `unmon_5000`) can produce sub-traces with 0 bytes (0 packets) or 14 or fewer packets (`len <= SKIP`) on underutilized paths. To prevent indexing and array-length errors inside `feats()`, traces with `len <= 14` bypass feature calculation and are **zero-padded across all 190 feature columns (`0.0000`)**.
 
-
-
-
-
-```
-
-```
